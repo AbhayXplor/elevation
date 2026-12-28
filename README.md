@@ -10,7 +10,7 @@ disclose?**
 Every hazard score and loss figure is computed by the Python pipeline in this repository
 from public data, and the whole thing runs in a browser with no backend.
 
-Built for **UAE Hackathon 2026, Pioneers track** (HCT Dubai Student Campus, 9-11 November).
+Built for **UAE Hackathon 2026, Pioneers track** (Dubai, 9-11 November).
 
 ---
 
@@ -332,7 +332,7 @@ next to the methodology, including the removed D8 term.
 ## Hackathon
 
 UAE Hackathon 2026, ninth edition, theme *Beyond Ideas, Into Impact*.
-Track 2, **Pioneers** (HCT Dubai Student Campus, 9-11 November 2026).
+Track 2, **Pioneers** (Dubai, 9-11 November 2026).
 
 Pioneers deliverables are an innovative idea and a Business Model Canvas. This repository is
 the working prototype behind both.
